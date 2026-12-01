@@ -141,6 +141,11 @@ export default function PropertyView({ property: p, isMine, onToggleMine, onBack
               icon={<CanvaIcon className="h-6 w-6" />}
               title="Canva"
               description="Canva access and brand templates"
+              extra={{
+                href: TOOLS.canvaLogins,
+                title: 'Canva logins',
+                hint: 'Google Sheet. Open it with your Mad Monkey email. No access? Ask your GM.',
+              }}
             />
           </li>
           <li className="flex">
@@ -172,10 +177,12 @@ type TileProps = {
   /** When to post (from the VIG SOP) */
   when?: string
   note?: string
+  /** A second link inside the card, e.g. where the tool's logins are */
+  extra?: { href: string; title: string; hint: string }
   large?: boolean
 }
 
-function Tile({ href, colour, onColour, icon, title, detail, description, when, note, large }: TileProps) {
+function Tile({ href, colour, onColour, icon, title, detail, description, when, note, extra, large }: TileProps) {
   const missing = !href
 
   const content = (
@@ -219,6 +226,40 @@ function Tile({ href, colour, onColour, icon, title, detail, description, when, 
     return (
       <div className="flex w-full flex-col rounded-2xl border border-dashed border-line p-5 sm:p-6" aria-disabled="true">
         {content}
+      </div>
+    )
+  }
+
+  if (extra?.href) {
+    // Two links in one card: the main link stretches over the whole card, the second sits on top of it
+    return (
+      <div
+        style={{ '--pop': colour } as CSSProperties}
+        className="lift group relative flex w-full flex-col rounded-2xl border border-line bg-surface p-5 sm:p-6"
+      >
+        <a
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex flex-1 flex-col after:absolute after:inset-0 after:rounded-2xl after:content-[''] focus-visible:outline-none focus-visible:after:outline focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-[#0081f7]"
+        >
+          {content}
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
+        <a
+          href={extra.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="relative z-[1] mt-5 flex items-start gap-3 rounded-xl border border-cream/20 bg-ink px-4 py-3 text-sm transition-colors hover:border-[color:var(--pop)]"
+        >
+          <Lock className="mt-0.5 h-4 w-4 shrink-0 text-pop-yellow" aria-hidden="true" />
+          <span className="min-w-0 flex-1">
+            <span className="block font-semibold text-cream">{extra.title}</span>
+            <span className="mt-0.5 block text-muted">{extra.hint}</span>
+          </span>
+          <ArrowUpRight className="mt-0.5 h-4 w-4 shrink-0 text-muted" aria-hidden="true" />
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
       </div>
     )
   }

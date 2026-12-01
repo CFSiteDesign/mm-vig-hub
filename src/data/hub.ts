@@ -20,6 +20,8 @@ export const TOOLS = {
   experienceDashboard: 'https://madmonkeyhostels.com/experiencedashboard',
   studio: 'https://studio.madmonkeygroup.com',
   canvaTemplates: 'https://www.canva.com/brand/brand-templates',
+  /** Canva logins: a Google Sheet locked to Mad Monkey email accounts. Link only, never the logins themselves. */
+  canvaLogins: 'https://docs.google.com/spreadsheets/d/1I80iPSpT6qwCvevZpmHRFDmafwNjFCYTrggBm_AJexI/edit?usp=sharing',
   /** Approved photos (Google Drive folder, anyone with the link can view). From the playbook .pptx. */
   brandImageLibrary: 'https://drive.google.com/drive/folders/11yZkyZhD4VQHbIyITo9kZw9rkxErSazE',
 }
