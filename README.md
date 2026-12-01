@@ -33,7 +33,7 @@ The playbook .pptx links the Experience Dashboard and the design tool to their
 - **Idea box**: set `SUGGEST_URL` to show the "Got an idea for the hub?" card
 
 Never put logins or passwords in this file. The page says logins are in the shared
-password manager and points people to their GM or Marketing for access.
+password manager and points people to their GM for access.
 
 ## The guides
 

@@ -34,7 +34,7 @@ export const ORIGINALS = {
 }
 
 /** Where every login lives. Shown wherever a tool needs signing in to. */
-export const LOGIN_NOTE = 'Logins are in the shared password manager. No access? Ask your GM or Marketing.'
+export const LOGIN_NOTE = 'Logins are in the shared password manager. No access? Ask your GM.'
 
 /* ------------------------------------------------------------------ */
 /* Guides that open inside the hub (#/sop, #/playbook)                 */

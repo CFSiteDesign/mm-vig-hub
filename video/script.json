@@ -14,7 +14,7 @@
     {"id": "whatsapp", "say": "Here's your guest WhatsApp group!", "caption": "Here's your guest WhatsApp group!"},
     {"id": "whatsapp-when", "say": "Post tonight's events in there, between two and four in the afternoon.", "caption": "Post tonight's events in there, between 2pm and 4pm."},
     {"id": "instagram", "say": "Underneath is the hostel's Instagram. Post Stories in the morning!", "caption": "Underneath is the hostel's Instagram. Post Stories in the morning!"},
-    {"id": "login", "say": "The login is in the shared password manager. No access? Just ask your G M or Marketing.", "caption": "The login is in the shared password manager. No access? Just ask your GM or Marketing."},
+    {"id": "login", "say": "The login is in the shared password manager. No access? Just ask your G M.", "caption": "The login is in the shared password manager. No access? Just ask your GM."},
     {"id": "tools", "say": "Below that are your tools.", "caption": "Below that are your tools."},
     {"id": "dashboard", "say": "The Experience Dashboard shows every event and tour. If it's not on the dashboard, don't post it!", "caption": "The Experience Dashboard shows every event and tour. If it's not on the dashboard, don't post it!"},
     {"id": "studio", "say": "And Mad Monkey Studio is where you make your event images.", "caption": "And MM Studio is where you make your event images."},
